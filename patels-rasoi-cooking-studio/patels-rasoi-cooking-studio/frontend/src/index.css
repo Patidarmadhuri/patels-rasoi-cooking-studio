@@ -1,0 +1,31 @@
+/* Custom styles mimicking warm cream and sage green palette */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background-color: #faf8f5; /* cream */
+}
+
+.bg-cream-100 { background-color: #fdf7ef; }
+.border-green-200 { border-color: #c8dccb; }
+.text-green-800 { color: #2f5d40; }
+.text-gray-700 { color: #4b5563; }
+.hover\:text-green-600:hover { color: #3b7e54; }
+.font-semibold { font-weight: 600; }
+.container { max-width: 1024px; margin-left: auto; margin-right: auto; }
+.mx-auto { margin-left: auto; margin-right: auto; }
+.px-4 { padding-left: 1rem; padding-right: 1rem; }
+.py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+.space-x-4 > * + * { margin-left: 1rem; }
+.min-h-screen { min-height: 100vh; }
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.flex-grow { flex-grow: 1; }
+.p-4 { padding: 1rem; }
+/* Buttons and forms used in pages */
+.btn { padding: 0.5rem 1rem; border-radius: 0.25rem; border: 1px solid transparent; cursor: pointer; }
+.btn-primary { background-color: #2f5d40; color: #fff; }
+.btn-primary:hover { background-color: #3b7e54; }
+.btn-secondary { background-color: #e1e5dd; color: #2f5d40; }
+.btn-secondary:hover { background-color: #d4dacd; }
+.form-input { width: 100%; padding: 0.5rem; margin-bottom: 0.75rem; border: 1px solid #cbd5e1; border-radius: 0.25rem; }
+.form-textarea { width: 100%; padding: 0.5rem; border: 1px solid #cbd5e1; border-radius: 0.25rem; min-height: 100px; }
